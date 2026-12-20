@@ -1,0 +1,6 @@
+{
+  "name": "Alternative Fashion Finder",
+  "description": "Discover affordable, independent fashion brands with similar aesthetics to luxury and mainstream labels using AI visual analysis and curated style matching.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
