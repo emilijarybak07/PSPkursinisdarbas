@@ -2,7 +2,6 @@
 
 **Projektas:** **Alternative Fashion Finder** – drabužių alternatyvų paieškos sistema, padedanti mados entuziastams atrasti panašios estetikos, pigesnius ir mažiau populiarius drabužių prekės ženklus pagal įkeltą drabužio nuotrauką, prekės ženklo pavadinimą arba rankiniu būdu pasirinktus stiliaus požymius.
 
-*(GitHub repozitorijos nuorodą ir, jei reikia, papildomus ekrano vaizdus įkelkite prieš galutinį pateikimą.)*
 
 ---
 
