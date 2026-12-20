@@ -10,9 +10,6 @@ A full-stack SaaS web application that helps fashion enthusiasts discover more a
 - **User Accounts, Preferences & Isolation**: Stateless Firebase Authentication paired with PostgreSQL persistence for saved brands and per-user search preferences (`defaultBudgetSlug`, `maxPopularityScore`), enforcing strict ownership verification on user-scoped routes.
 - **Role-Based Admin Catalog Management**: Server-enforced `admin` role (`PATCH /api/admin/brands/:id`) for maintaining brand popularity scores and price segments, returning HTTP `403` for standard `user` accounts.
 
-## Architecture Document
-
-- [Architecture Document](./docs/ARCHITECTURE.md) *(placeholder link — add your system diagram and architecture write-up here)*
 
 ## Prerequisites
 
